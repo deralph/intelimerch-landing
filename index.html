@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InteliMerch — Turn Fans Into Revenue</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ── NAV ── -->
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <img src="logo.jpg" alt="InteliMerch" />
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#fans">For fans</a></li>
+    <li><a href="#creators">For creators</a></li>
+    <li><a href="#who">Who it's for</a></li>
+    <li><a href="#waitlist" class="nav-cta">Join waitlist</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-tag">Smart merch for the creator economy</div>
+  <h1>
+    GIVE YOUR<br />
+    FANS <span class="amber">MORE.</span><br />
+    <span class="outline-amber">EARN</span> MORE.
+  </h1>
+  <p class="hero-sub">
+    Intelimerch helps you turn fan loyalty into cold, hard cash — starting with merch embedded with NFC technology.
+  </p>
+  <div class="hero-cta-group">
+    <a href="#waitlist" class="btn-primary">Sign me up ↗</a>
+    <a href="#how" class="btn-ghost">See how it works</a>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ── TICKER ── -->
+<div class="ticker-wrap" aria-hidden="true">
+  <div class="ticker">
+    <!-- duplicated for seamless loop -->
+    <span class="ticker-item">NFC-POWERED MERCH <span class="ticker-dot"></span></span>
+    <span class="ticker-item">FAN ECONOMY <span class="ticker-dot"></span></span>
+    <span class="ticker-item">DIRECT FAN RELATIONSHIPS <span class="ticker-dot"></span></span>
+    <span class="ticker-item">EXCLUSIVE CONTENT <span class="ticker-dot"></span></span>
+    <span class="ticker-item">RECURRING REVENUE <span class="ticker-dot"></span></span>
+    <span class="ticker-item">VERIFIED OWNERSHIP <span class="ticker-dot"></span></span>
+    <span class="ticker-item">NFC-POWERED MERCH <span class="ticker-dot"></span></span>
+    <span class="ticker-item">FAN ECONOMY <span class="ticker-dot"></span></span>
+    <span class="ticker-item">DIRECT FAN RELATIONSHIPS <span class="ticker-dot"></span></span>
+    <span class="ticker-item">EXCLUSIVE CONTENT <span class="ticker-dot"></span></span>
+    <span class="ticker-item">RECURRING REVENUE <span class="ticker-dot"></span></span>
+    <span class="ticker-item">VERIFIED OWNERSHIP <span class="ticker-dot"></span></span>
+  </div>
+</div>
+
+<!-- ── HOW IT WORKS ── -->
+<section class="how-section" id="how">
+  <div class="how-grid">
+    <div>
+      <span class="section-label reveal">How It Works</span>
+      <h2 class="section-title reveal reveal-delay-1">THREE<br />STEPS TO<br /><span style="color:var(--amber)">OWNERSHIP</span></h2>
+      <div class="how-steps" id="howSteps">
+        <div class="step active" data-step="0">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>We Build Your Smart Merch</h3>
+            <p>You bring the idea. We handle design, production, and embed an NFC chip into every merch piece of yours.</p>
+          </div>
+        </div>
+        <div class="step" data-step="1">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>You Program the Experience</h3>
+            <p>Use our software to decide what your fans get access to when they buy — exclusive content, concert tickets, private livestreams, anything you choose.</p>
+          </div>
+        </div>
+        <div class="step" data-step="2">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Fans Tap. You Win.</h3>
+            <p>See exactly who your most committed fans are. Reach them directly. Reward them for showing up, and watch more fans buy just to be part of it.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="how-visual reveal reveal-delay-3">
+      <div class="phone-mockup">
+        <div class="phone-glow"></div>
+        <div class="phone-frame">
+          <div class="phone-notch"></div>
+          <div class="phone-screen" id="phoneScreen">
+            <div class="phone-icon" id="phoneIcon">📲</div>
+            <h4 id="phoneTitle">Tap your merch</h4>
+            <p id="phoneText">Hold your phone near the NFC tag to activate your experience</p>
+            <button class="phone-btn" id="phoneBtn">Activate Now</button>
+          </div>
+        </div>
+        <div class="floating-badge left">
+          <span class="badge-icon">🎵</span>
+          <span>Exclusive track<br /><strong style="color:var(--amber)">Unlocked</strong></span>
+        </div>
+        <div class="floating-badge right">
+          <span class="badge-icon">📍</span>
+          <span>Lagos, NG<br /><strong style="color:var(--amber)">1,820 scans</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHAT FANS GET ── -->
+<section id="fans" style="padding: 7rem 5vw;">
+  <div class="fans-section">
+    <div class="fans-header">
+      <div>
+        <span class="section-label reveal">For Your Fans</span>
+        <h2 class="section-title reveal reveal-delay-1">WHAT YOUR<br />FANS GET</h2>
+      </div>
+      <p class="section-body reveal reveal-delay-2" style="text-align:right; max-width:380px;">
+        Every piece of merch becomes a key. A key that unlocks a world only your real fans can enter.
+      </p>
+    </div>
+    <div class="fans-grid">
+      <div class="fan-card reveal reveal-delay-1">
+        <div class="fan-icon">🎵</div>
+        <h3>Exclusive Content</h3>
+        <p>Unreleased music. Behind-the-scenes moments. Private drops your biggest fans can access instantly.</p>
+      </div>
+      <div class="fan-card reveal reveal-delay-2">
+        <div class="fan-icon">⚡</div>
+        <h3>Early Access</h3>
+        <p>Give supporters first access to merch drops, tickets, announcements, and limited experiences before anyone else.</p>
+      </div>
+      <div class="fan-card reveal reveal-delay-3">
+        <div class="fan-icon">🔒</div>
+        <h3>Private Communities</h3>
+        <p>Unlock fan clubs, group chats, Discord servers, or members-only spaces for verified supporters.</p>
+      </div>
+      <div class="fan-card reveal reveal-delay-1">
+        <div class="fan-icon">🎤</div>
+        <h3>Real-World Perks</h3>
+        <p>Meet-and-greets, backstage access, event invites, discounts, and surprise rewards for loyal fans.</p>
+      </div>
+      <div class="fan-card reveal reveal-delay-2">
+        <div class="fan-icon">✅</div>
+        <h3>Verified Ownership</h3>
+        <p>Every item proves authenticity with a tap — helping fans know they own the real thing.</p>
+      </div>
+      <div class="fan-card reveal reveal-delay-3" style="background: var(--amber); display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+        <div style="font-family: var(--font-display); font-size: 4rem; color: var(--black); line-height:1; margin-bottom:1rem;">MORE<br />THAN<br />MERCH</div>
+        <p style="color:rgba(0,0,0,0.6); font-size:0.9rem;">It's an experience only your fans can unlock.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── STAT BAND ── -->
+<div class="stat-band">
+  <h2 class="reveal">TAP INTO THE<br />$16B GLOBAL<br />MERCH INDUSTRY</h2>
+  <p class="reveal reveal-delay-2">And keep every relationship you build.</p>
+</div>
+
+<!-- ── WHAT CREATORS GET ── -->
+<section class="creator-section" id="creators">
+  <div class="creator-inner">
+    <div>
+      <span class="section-label reveal">For You, The Creator</span>
+      <h2 class="section-title reveal reveal-delay-1">WHAT YOU<br />ACTUALLY<br /><span style="color:var(--amber)">GET</span></h2>
+      <p class="section-body reveal reveal-delay-2">
+        Stop renting your audience from platforms. Intelimerch gives you the tools to own it.
+      </p>
+      <div style="margin-top: 2rem;" class="reveal reveal-delay-3">
+        <a href="#waitlist" class="btn-primary">Start building →</a>
+      </div>
+    </div>
+    <div class="benefits-list">
+      <div class="benefit-item reveal reveal-delay-1">
+        <div class="benefit-icon">💰</div>
+        <div>
+          <h4>Revenue from merch sales</h4>
+          <p>Make money from merch by tapping into the $16B global merch industry.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-delay-2">
+        <div class="benefit-icon">🔗</div>
+        <div>
+          <h4>Direct fan relationships</h4>
+          <p>Know who your biggest supporters are and reach them without relying on algorithms.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-delay-3">
+        <div class="benefit-icon">🔄</div>
+        <div>
+          <h4>Recurring engagement</h4>
+          <p>Keep fans coming back long after the first purchase with unlockable experiences and updates.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-delay-4">
+        <div class="benefit-icon">📊</div>
+        <div>
+          <h4>Actionable fan insights</h4>
+          <p>See what fans engage with most and reward the supporters driving your community forward.</p>
+        </div>
+      </div>
+      <div class="benefit-item reveal reveal-delay-5">
+        <div class="benefit-icon">❤️</div>
+        <div>
+          <h4>Stronger fan loyalty</h4>
+          <p>Make fans feel closer to you with experiences they can't get anywhere else.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WHO IT'S FOR ── -->
+<section id="who" style="padding: 7rem 5vw;">
+  <div class="who-section">
+    <span class="section-label reveal">Who It's For</span>
+    <h2 class="section-title reveal reveal-delay-1">BUILT FOR<br /><span style="color:var(--amber)">CREATORS</span><br />LIKE YOU</h2>
+    <p class="section-body reveal reveal-delay-2">
+      Intelimerch is for creators who want to turn attention into real revenue and real relationships.
+    </p>
+    <div class="who-scroller">
+      <div class="who-card reveal reveal-delay-1">
+        <span class="who-emoji">🎵</span>
+        <h3>Musicians & Artists</h3>
+        <p>Turn every drop into more than merch. Build deeper fan access through music, exclusives, and experiences that live beyond streaming platforms.</p>
+      </div>
+      <div class="who-card reveal reveal-delay-2">
+        <span class="who-emoji">🎬</span>
+        <h3>Filmmakers & Storytellers</h3>
+        <p>Turn your audience into a funding and engagement engine. Give fans behind-the-scenes access, early screenings, and interactive ownership of your creative world.</p>
+      </div>
+      <div class="who-card reveal reveal-delay-3">
+        <span class="who-emoji">📱</span>
+        <h3>Influencers & Digital Creators</h3>
+        <p>Monetize your audience in a way that doesn't rely on algorithms. Reward your most loyal followers with access they can actually unlock and own.</p>
+      </div>
+      <div class="who-card reveal reveal-delay-1">
+        <span class="who-emoji">⚽</span>
+        <h3>Sports Clubs & Athletes</h3>
+        <p>Give fans a direct way to connect beyond match day — from exclusive content to real-world perks and verified collectibles.</p>
+      </div>
+      <div class="who-card reveal reveal-delay-2">
+        <span class="who-emoji">🎪</span>
+        <h3>Events, Festivals & Communities</h3>
+        <p>Extend the life of your event beyond the venue. Turn tickets and merch into ongoing engagement and future revenue.</p>
+      </div>
+      <div class="who-card reveal reveal-delay-3">
+        <span class="who-emoji">🚀</span>
+        <h3>Emerging Brands & Labels</h3>
+        <p>Build loyalty from day one. Turn your first customers into a community that keeps coming back.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MANIFESTO ── -->
+<section class="manifesto">
+  <div class="manifesto-inner">
+    <span class="section-label reveal">The Future of Fandom</span>
+    <h2 class="reveal reveal-delay-1">
+      RIGHT NOW,<br />
+      <span class="line-outline">PLATFORMS</span><br />
+      OWN YOUR<br />
+      <span class="line-amber">AUDIENCE.</span>
+    </h2>
+    <p class="manifesto-body reveal reveal-delay-2">
+      Intelimerch changes that. Every piece of merch becomes a direct line to your fans, a tool for recurring revenue, a key to unlock deeper experiences, and a way to build a real, owned community.
+    </p>
+    <p class="manifesto-body reveal reveal-delay-3" style="font-size:1.3rem; font-family: var(--font-body); font-weight:700; color: var(--white);">
+      This isn't just merch anymore.<br />It's your fan economy.
+    </p>
+    <div class="manifesto-pills reveal reveal-delay-4">
+      <span class="pill">Direct fan line</span>
+      <span class="pill">Recurring revenue</span>
+      <span class="pill">Deeper experiences</span>
+      <span class="pill">Real community</span>
+      <span class="pill">Owned audience</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── WAITLIST FORM ── -->
+<section class="waitlist-section" id="waitlist">
+  <div class="waitlist-glow"></div>
+  <div class="waitlist-inner">
+    <span class="section-label reveal">Limited Early Access</span>
+    <h2 class="section-title reveal reveal-delay-1">JOIN THE<br /><span style="color:var(--amber)">WAITLIST</span></h2>
+    <p class="section-body reveal reveal-delay-2">
+      Be among the first creators using smart merch to turn attention into lasting income and loyalty.
+    </p>
+
+    <div class="form-card reveal reveal-delay-3">
+      <div id="formWrapper">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" placeholder="Your first name" required />
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Your last name" required />
+          </div>
+        </div>
+        <div class="form-group full">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group full">
+          <label for="creatorType">I am a...</label>
+          <select id="creatorType" name="creatorType" required>
+            <option value="" disabled selected>Select your creator type</option>
+            <option value="Musician / Artist">Musician / Artist</option>
+            <option value="Filmmaker / Storyteller">Filmmaker / Storyteller</option>
+            <option value="Influencer / Digital Creator">Influencer / Digital Creator</option>
+            <option value="Sports Club / Athlete">Sports Club / Athlete</option>
+            <option value="Event / Festival / Community">Event / Festival / Community</option>
+            <option value="Brand / Label">Brand / Label</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group full">
+          <label for="instagram">Instagram / Social Handle (optional)</label>
+          <input type="text" id="instagram" name="instagram" placeholder="@yourhandle" />
+        </div>
+        <div class="form-loading" id="formLoading">
+          <div class="spinner"></div> Submitting...
+        </div>
+        <button class="btn-primary form-submit" id="submitBtn" onclick="submitForm(event)">
+          Join the Waitlist ↗
+        </button>
+        <p class="form-note">🔒 No spam. Ever. Just early access and exclusive updates.</p>
+      </div>
+
+      <div class="form-success" id="formSuccess">
+        <div class="success-icon">🎉</div>
+        <h3>You're on the list!</h3>
+        <p>We'll reach out when early access opens. Watch your inbox — this will be worth it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-logo">
+    <img src="logo.jpg" alt="InteliMerch" />
+  </div>
+  <p>© 2025 InteliMerch. All rights reserved.</p>
+  <ul class="footer-links">
+    <li><a href="#">Privacy</a></li>
+    <li><a href="#">Terms</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#waitlist">Join waitlist</a></li>
+  </ul>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
