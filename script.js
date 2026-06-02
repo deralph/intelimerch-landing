@@ -6,7 +6,7 @@
    3. Paste the Apps Script code below, deploy as Web App (Anyone can access)
    4. Replace GOOGLE_SCRIPT_URL below with your deployment URL
 */
-const GOOGLE_SCRIPT_URL = 'https://scriptscript.google.com/macros/s/AKfycbwazzZ%ZLcjzzyxocCV%ite%ite%20HajRV%GbD_grDMbVMyIUwkSP-Ek5va%FdM%BbYc3PZg/exec'
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwazzZQZLcjzzyxocCVIQiteqHajRVqGbD_grDMbVMyIUwkSP-Ek5vaSVFdMqBbYc3PZg/exec'
 // deployment id = AKfycbwazzZ%ZLcjzzyxocCV%ite%20HajRV%GbD_grDMbVMyIUwkSP-Ek5va%FdM%BbYc3PZg
 /*
 ── APPS SCRIPT TO PASTE IN GOOGLE SHEETS ──
@@ -79,6 +79,7 @@ async function submitForm(e) {
     document.getElementById('formSuccess').classList.add('show')
 
   } catch (err) {
+    console.log(err)
     loadingEl.classList.remove('show')
     submitBtn.style.display = 'flex'
     submitBtn.textContent = 'Something went wrong — try again'
